@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repo": "Jollyhrothgar/resume",
-    "commit": "784412d"
+    "commit": "36e56b1"
   },
   "basics": {
     "name": "Mike Beaumier",
@@ -41,7 +41,7 @@
           "highlights": [
             "Built the shared songbook bluegrass never had: jams keep printing their own jam books or fake books of the same songs, with no way to share or correct them, so bluegrassbook.com works the way a jam does, edited by its players and always current",
             "Architected and built the data pipeline that normalizes 19,500+ musical works from 15 sources in six formats, from website HTML to a handwritten 1981 songbook, into one editable representation of lyrics, chords, and tabs, so one set of editors and renderers serves the whole library",
-            "Designed and built automatic genre tagging for the whole library from the MusicBrainz music database, placing each song it finds there by who wrote it and which players across the bluegrass canon recorded it; it organizes the collections musicians browse, and musicians can correct any label",
+            "Designed and built the genre taxonomy behind the collections musicians browse: merged duplicate MusicBrainz song records with a graph algorithm (union-find on titles and writers), then labeled songs by their share of bluegrass recording artists",
             "Reverse-engineered TablEdit's closed binary format, the most common format for bluegrass tabs, so musicians open, play, edit, and print their TablEdit files free in any browser",
             "Architected and built the full stack: a static web app with in-browser search, a Postgres backend with row-level security and sign-in, serverless functions that turn each musician's edit into a versioned commit and hold complex ones for moderation, and CI on a self-hosted home-lab runner that tests every change and deploys the site",
             "Built a notation editor and player that opens TablEdit files and the site's open tab format and plays several instruments together in the browser, slowed down, looped, or in another key",
@@ -198,7 +198,7 @@
               "highlights": [
                 "Conceived, prototyped, architected, and led the launch of a Gemini-powered LLM copilot that flagged ad-policy violations for Google's content reviewers, used in 40,000+ reviews a day and raising throughput 30% in A/B tests",
                 "Created the product area from nothing: defined its vision and roadmap, formed the working group, and won resources across teams and organizations to build it",
-                "Built and led the team of engineers, analysts, and product managers that took the copilot from prototype to production, specifying the system end to end: data infrastructure, an LLM reasoning core, and a Chrome extension for reviewers",
+                "Built the copilot's prototype and validation flow, architected the production system end to end, and assembled and led the engineers, analysts, and product managers who built it: data infrastructure, LLM reasoning core, and a Chrome extension for reviewers",
                 "Designed and scoped the A/B testing framework whose randomized controlled trials gated every launch of the copilot, guided the engineer who built it, and ran the post-launch A/B testing, so the effect measured at each launch was causal",
                 "Designed the copilot for internet scale: split long pages into chunks and classified passages by policy category in one few-shot LLM call per chunk, with every policy distilled into the prompt, so no retrieval layer was needed"
               ]
@@ -253,7 +253,7 @@
               ]
             }
           ],
-          "summary": "Google stops serving ads on web pages that break its content policies; built the forecasting, classifiers, and measurement that decided which of billions of pages human reviewers saw and which could be judged automatically"
+          "summary": "Data science, machine learning, and LLM systems for Google's ad-policy enforcement: the forecasting, classifiers, and measurement that decided which of billions of web pages human reviewers saw and which could be judged automatically"
         },
         {
           "title": "Senior Data Scientist, Google Customer Solutions",
