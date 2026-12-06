@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repo": "Jollyhrothgar/resume",
-    "commit": "36e56b1"
+    "commit": "61b8d7c"
   },
   "basics": {
     "name": "Mike Beaumier",
@@ -208,7 +208,7 @@
               "year": "2024-2025",
               "highlights": [
                 "Guided the design and validated the launch of Google's LLM auto-labeling classifiers, trusted only where the lower bound of the 95% confidence interval on precision cleared 80%, scaling review 10x across billions of web pages",
-                "Set Google Ads Safety's org-wide launch QA for LLM content classifiers, designing and building the sampling-and-review check for classifiers set to launch unchecked after tuning on dozens of examples",
+                "Set Google Ads Safety's org-wide launch QA for LLM content classifiers, designing and building the sampling-and-review check for classifiers set to launch unchecked after prompt tuning on dozens of examples",
                 "Built precision dashboards for Google's production LLM content classifiers on a continuous stream of human-reviewed samples, with bootstrapped confidence intervals to tell real drops from noise and flag underperformers"
               ]
             },
