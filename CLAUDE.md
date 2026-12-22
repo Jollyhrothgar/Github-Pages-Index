@@ -78,7 +78,8 @@ The projects page is a curated list, not every public repo on
 https://github.com/Jollyhrothgar/. Mike chose it in October 2026:
 
 - Featured: Bluegrass Book (https://bluegrassbook.com)
-- AI engineering: the arch, session, vault and write Claude Code plugins; Recursive Language Models;
+- AI engineering: the arch, session, vault and write Claude Code plugins; Long COVID Literature
+  Engine (`long-covid-literature-engine`, paused); Recursive Language Models;
   Data Takedown; Track Splitter
 - Tools for life: Bluegrass Mic Plot, GitHub Fitness, Baby Tracker (public on purpose), Wood Cut, the equity tax
   calculator (`financial_calculator`), meshfix

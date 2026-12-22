@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="For 12 landmark long COVID findings, how many months before the literature linked them a method ranked them in its top 50: borrowing from sister conditions reached 36 months for 5 of them; 4 were not reached by any method.">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="34.0" y="54.0" font-size="30" fill="#1a1a1a" text-anchor="start" font-weight="700" font-family="Playfair Display, Georgia, serif">How early could it have seen them?</text>
+<text x="34.0" y="84.0" font-size="15" fill="#444444" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Months before each landmark finding was linked to long COVID that a method</text>
+<text x="34.0" y="104.0" font-size="15" fill="#444444" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">ranked it in its top 50, using only papers published before that point</text>
+<line x1="300.0" y1="138" x2="300.0" y2="435" stroke="#e6e6e6" stroke-width="1"/>
+<text x="300.0" y="132.0" font-size="13" fill="#8a8a8a" text-anchor="middle" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">36 mo</text>
+<line x1="452.0" y1="138" x2="452.0" y2="435" stroke="#e6e6e6" stroke-width="1"/>
+<text x="452.0" y="132.0" font-size="13" fill="#8a8a8a" text-anchor="middle" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">24</text>
+<line x1="604.0" y1="138" x2="604.0" y2="435" stroke="#e6e6e6" stroke-width="1"/>
+<text x="604.0" y="132.0" font-size="13" fill="#8a8a8a" text-anchor="middle" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">12</text>
+<line x1="680.0" y1="138" x2="680.0" y2="435" stroke="#e6e6e6" stroke-width="1"/>
+<text x="680.0" y="132.0" font-size="13" fill="#8a8a8a" text-anchor="middle" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">6</text>
+<line x1="756.0" y1="138" x2="756.0" y2="435" stroke="#e6e6e6" stroke-width="1"/>
+<text x="756.0" y="132.0" font-size="13" fill="#8a8a8a" text-anchor="middle" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">0</text>
+<text x="34.0" y="155.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">GPCR autoantibodies</text>
+<circle cx="300.0" cy="150" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="300.0" cy="150" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="180.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Circulating spike protein</text>
+<line x1="680.0" y1="175" x2="300.0" y2="175" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="680.0" cy="175" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="300.0" cy="175" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="205.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Viral antigen in the gut</text>
+<line x1="680.0" y1="200" x2="300.0" y2="200" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="680.0" cy="200" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="300.0" cy="200" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="230.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Low cortisol, EBV, T cells</text>
+<line x1="680.0" y1="225" x2="300.0" y2="225" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="680.0" cy="225" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="300.0" cy="225" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="255.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Low serotonin</text>
+<circle cx="300.0" cy="250" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="280.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Microclots</text>
+<circle cx="604.0" cy="275" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="305.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">T cells in tissue at 2 years</text>
+<line x1="300.0" y1="300" x2="680.0" y2="300" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="300.0" cy="300" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="680.0" cy="300" r="6" fill="#1f6f8b" stroke="#ffffff" stroke-width="2"/>
+<text x="34.0" y="330.0" font-size="16" fill="#1a1a1a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Complement activation</text>
+<circle cx="680.0" cy="325" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="34.0" y="355.0" font-size="16" fill="#8a8a8a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Viral persistence</text>
+<text x="756.0" y="355.0" font-size="13" fill="#8a8a8a" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">not reached</text>
+<text x="34.0" y="380.0" font-size="16" fill="#8a8a8a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">WASF3 (ME/CFS)</text>
+<text x="756.0" y="380.0" font-size="13" fill="#8a8a8a" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">not reached</text>
+<text x="34.0" y="405.0" font-size="16" fill="#8a8a8a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Muscle damage after exertion</text>
+<text x="756.0" y="405.0" font-size="13" fill="#8a8a8a" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">not reached</text>
+<text x="34.0" y="430.0" font-size="16" fill="#8a8a8a" text-anchor="start" font-weight="500" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Blood-brain barrier</text>
+<text x="756.0" y="430.0" font-size="13" fill="#8a8a8a" text-anchor="end" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">not reached</text>
+<circle cx="40" cy="465" r="6" fill="#1f6f8b"/>
+<text x="54.0" y="470.0" font-size="14" fill="#444444" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Borrowing from ME/CFS, POTS and other sister conditions</text>
+<circle cx="516" cy="465" r="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="530.0" y="470.0" font-size="14" fill="#444444" text-anchor="start" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">Without them</text>
+</svg>
